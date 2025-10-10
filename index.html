@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple E-Commerce</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🛒 My E-Commerce Store</h1>
+    <div id="cart">
+      <span>Cart: </span>
+      <span id="cart-count">0</span> items
+    </div>
+  </header>
+
+  <main>
+    <h2>Products</h2>
+    <div class="products" id="product-list">
+      <!-- Products will load from JS -->
+    </div>
+
+    <h2>Shopping Cart</h2>
+    <ul id="cart-items"></ul>
+    <p id="total-price">Total: $0</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
